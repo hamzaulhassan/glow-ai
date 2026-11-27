@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLOW AI WRITER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">GLOW<span> AI</span></div>
+  <div class="status">● YOUR CREATIVE AI</div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="tag">✦ NEXT GENERATION AI</div>
+    <h1>CREATE SOMETHING<br><span>EXTRAORDINARY.</span></h1>
+    <p>Your ideas deserve powerful words. Meet your intelligent writing partner.</p>
+  </section>
+
+  <section class="writer">
+    <h2>What would you like to create?</h2>
+    <textarea id="prompt" placeholder="Describe what you want GLOW AI to create..."></textarea>
+
+    <div class="controls">
+      <select id="type">
+        <option value="Email">Professional Email</option>
+        <option value="Blog">Blog Article</option>
+        <option value="Advertisement">Advertisement</option>
+        <option value="Social Media Post">Social Media Post</option>
+        <option value="Business Description">Business Description</option>
+        <option value="Story">Creative Story</option>
+      </select>
+
+      <select id="language">
+        <option value="English">English</option>
+        <option value="Urdu">Urdu</option>
+      </select>
+    </div>
+
+    <button id="generate">✦ Generate with GLOW AI</button>
+
+    <div class="result">
+      <h3>Your Creation</h3>
+      <div id="output">Your generated content will appear here.</div>
+      <button id="copy">Copy Content</button>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 GLOW TECHNOLOGIES · ALL RIGHTS RESERVED</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
