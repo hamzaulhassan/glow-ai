@@ -2,7 +2,7 @@
   "name": "glow-ai-writing-tool",
   "version": "1.0.0",
   "description": "GLOW TECHNOLOGIES AI Writing Tool",
-  "main": "server.js",
+  "type": "module",
   "scripts": {
     "start": "node server.js"
   },
